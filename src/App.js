@@ -8,6 +8,7 @@ import ListeningCard from './components/ListeningCard';
 import LessonScreen from './components/LessonScreen';
 import DialogueScreen from './components/DialogueScreen';
 import MowiLogo from './components/brand/MowiLogo';
+import MowiFox from './components/brand/MowiFox';
 import TopicPicker from './components/TopicPicker';
 import { loadTopics, saveTopics } from './lib/topics';
 import { topicOfModule } from './data/topicMap';
@@ -382,7 +383,7 @@ export default function App() {
       <SafeAreaView style={styles.screen}>
         <StatusBar barStyle="dark-content" />
         <ScrollView contentContainerStyle={styles.center}>
-          <MowiLogo size={96} streak={skills.streak} />
+          <MowiFox size={110} />
           <Text style={styles.brand}>Mówi</Text>
           <Text style={styles.tagline}>Escucha, repite y habla con fluidez</Text>
           <Text style={styles.label}>¿Cómo te llamas?</Text>
@@ -410,7 +411,7 @@ export default function App() {
 
   const header = (
     <View style={styles.header}>
-      <MowiLogo size={34} streak={skills.streak} showSeal={false} />
+      <MowiFox size={34} />
       <View style={{ flex: 1 }}>
         <Text style={styles.hName}>{name}</Text>
         <Text style={styles.hSub}>{course.flag} {course.name} · Inmersión</Text>
@@ -694,6 +695,7 @@ const styles = StyleSheet.create({
   tab: { alignItems: 'center', flex: 1 },
   tabText: { fontSize: 10, color: '#94A3B8', fontWeight: '700', marginTop: 2 },
 });
+
 
 
 
