@@ -161,3 +161,12 @@ Pantalla donde el usuario pega un texto de su vida real (un correo, una lista, u
 - Antes de cada cambio grande, copia de seguridad en `.zip`.
 - Un archivo a la vez en cada bloque, para que nada se corte.
 - Este documento se actualiza al terminar cada fase.
+
+---
+
+## 13. Identidad del personaje (actualizado)
+
+- **Personaje oficial:** zorro naranja con gafas azules, bufanda azul y sello ą en ámbar.
+- **Versión del icono:** `assets/brand/mowi-fox.svg`, convertido a `public/apple-touch-icon.png` (180 px) y `public/icon-512.png` (512 px).
+- **Sustituye** al búho y al águila de referencia como personaje principal. El búho queda como archivo histórico.
+- **Pendiente:** adaptar el zorro dentro de la app (cabecera, bienvenida y profesores), y variantes por tema (bufanda cambia según el tema elegido).
