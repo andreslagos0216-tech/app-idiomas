@@ -9,6 +9,7 @@ import LessonScreen from './components/LessonScreen';
 import DialogueScreen from './components/DialogueScreen';
 import MowiLogo from './components/brand/MowiLogo';
 import MowiFox from './components/brand/MowiFox';
+import FoxVariant from './components/brand/FoxVariant';
 import TopicPicker from './components/TopicPicker';
 import { loadTopics, saveTopics } from './lib/topics';
 import { topicOfModule } from './data/topicMap';
@@ -459,8 +460,13 @@ export default function App() {
 
         {topics.length > 0 && (
           <View style={styles.topicBar}>
-            <Text style={styles.topicBarTitle}>Tu ruta: {topics.map((id) => (TOPICS.find((t) => t.id === id) || {}).icon || '').join(' ')}</Text>
-            <Text style={styles.topicBarSub}>{tp.finished}/{tp.total} módulos de tus temas</Text>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <FoxVariant topic={topics[0]} size={46} />
+              <View style={{ flex: 1 }}>
+                <Text style={styles.topicBarTitle}>Tu ruta: {topics.map((id) => (TOPICS.find((t) => t.id === id) || {}).icon || '').join(' ')}</Text>
+              <Text style={styles.topicBarSub}>{tp.finished}/{tp.total} módulos de tus temas</Text>
+              </View>
+            </View>
             <View style={styles.track}><View style={[styles.fill, { width: (tp.total ? Math.round((tp.finished / tp.total) * 100) : 0) + '%' }]} /></View>
           </View>
         )}
@@ -695,6 +701,7 @@ const styles = StyleSheet.create({
   tab: { alignItems: 'center', flex: 1 },
   tabText: { fontSize: 10, color: '#94A3B8', fontWeight: '700', marginTop: 2 },
 });
+
 
 
 
