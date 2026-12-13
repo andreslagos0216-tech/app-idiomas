@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import * as Speech from 'expo-speech';
 import { TOPICS } from '../data/topics';
+import FoxVariant from './brand/FoxVariant';
 
 const MAX = 5;
 
@@ -64,7 +65,7 @@ export default function TopicPicker({ initial = [], onDone }) {
           return (
             <View key={t.id} style={[styles.card, { borderColor: on ? t.color : '#E2E8F0', backgroundColor: on ? t.color + '18' : '#FFFFFF' }]}>
               <TouchableOpacity onPress={() => toggle(t.id)}>
-                <Text style={styles.icon}>{t.icon}</Text>
+                <FoxVariant topic={t.id} size={64} />
                 <Text style={styles.name}>{t.name}</Text>
                 <Text style={styles.desc}>{t.desc}</Text>
                 <Text style={[styles.level, { color: t.color }]}>Nivel {t.level}</Text>
@@ -114,3 +115,4 @@ const styles = StyleSheet.create({
   btnOff: { backgroundColor: '#CBD5E1' },
   btnTxt: { color: '#FFFFFF', fontWeight: '800', fontSize: 15 },
 });
+
