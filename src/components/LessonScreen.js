@@ -4,6 +4,8 @@ import { ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from 
 import { Ionicons } from '@expo/vector-icons';
 import * as Speech from 'expo-speech';
 import * as FB from '../lib/feedback';
+import FoxMood from './brand/FoxMood';
+import * as RX from '../lib/reactions';
 
 const PASS = 80;
 const MAX_TRIES = 3;
@@ -378,7 +380,7 @@ function Step({ lesson, langCode, onNext, onWrong, onAnswer }) {
 
   const finish = (ok, note) => {
     setResult({ ok, note });
-    ok ? FB.correct() : FB.wrong();
+    if (ok) RX.soundCorrect(); else if (note && /casi|casi/i.test(note)) RX.soundAlmost(); else RX.soundWrong();
     if (onAnswer) onAnswer(lesson.type, ok, lesson.audio || lesson.targetPhrase || (lesson.answers && lesson.answers[0]));
     if (!ok) onWrong();
   };
@@ -505,4 +507,5 @@ const styles = StyleSheet.create({
   cont: { padding: 16, borderRadius: 14, alignItems: 'center', marginTop: 6 },
   contText: { color: '#FFFFFF', fontWeight: '800', fontSize: 15 },
 });
+
 
