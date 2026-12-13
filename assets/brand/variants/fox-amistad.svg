@@ -62,5 +62,5 @@
   <path d="M168 380 Q256 400 344 380 L350 404 Q256 424 162 404 Z" fill="#7C3AED"/>
   <circle cx="330" cy="430" r="34" fill="#F59E0B" stroke="#FFFFFF" stroke-width="6"/>
   <text x="330" y="444" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#FFFFFF">ą</text>
-</svg>
 
+<path d="M300 120 Q300 90 330 90 L380 90 Q410 90 410 120 Q410 150 380 150 L350 150 L330 170 L330 150 Q300 150 300 120 Z" fill="#7C3AED"/></svg>
