@@ -170,3 +170,15 @@ Pantalla donde el usuario pega un texto de su vida real (un correo, una lista, u
 - **Versión del icono:** `assets/brand/mowi-fox.svg`, convertido a `public/apple-touch-icon.png` (180 px) y `public/icon-512.png` (512 px).
 - **Sustituye** al búho y al águila de referencia como personaje principal. El búho queda como archivo histórico.
 - **Pendiente:** adaptar el zorro dentro de la app (cabecera, bienvenida y profesores), y variantes por tema (bufanda cambia según el tema elegido).
+
+---
+
+## 14. Avance de identidad (estado)
+
+- ✅ Zorro oficial como icono (`public/apple-touch-icon.png`, `public/icon-512.png`).
+- ✅ Zorro dentro de la app: bienvenida y cabecera.
+- ✅ Variantes por tema con accesorio (9 temas): pantalla de temas.
+- ✅ Zorro del tema activo en la barra "Tu ruta".
+- ⏳ Pendiente: zorro con reacciones (acierto, error, celebración) en las lecciones.
+- ⏳ Pendiente: decidir si el perfil usa el zorro como avatar por defecto (sin águilas, descartadas).
+- ⏸ Voz con IA: servidor listo (`api/tts.js`), pendiente de saldo en OpenAI.
