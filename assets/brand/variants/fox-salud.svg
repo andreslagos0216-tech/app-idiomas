@@ -1,0 +1,66 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="202" fill="none" stroke="#FFFFFF" stroke-width="10" opacity="0.7"/>
+
+  <!-- Cuerpo sentado -->
+  <ellipse cx="256" cy="400" rx="130" ry="92" fill="url(#fur)"/>
+  <ellipse cx="256" cy="410" rx="80" ry="64" fill="#FFFFFF"/>
+
+  <!-- Cola con punta blanca -->
+  <path d="M370 420 Q470 400 440 320 Q420 370 380 380 Z" fill="url(#fur)"/>
+  <ellipse cx="438" cy="330" rx="26" ry="22" fill="#FFFFFF"/>
+
+  <!-- Orejas -->
+  <path d="M140 210 Q128 130 168 118 Q196 124 214 190 Z" fill="url(#fur)"/>
+  <path d="M372 210 Q384 130 344 118 Q316 124 298 190 Z" fill="url(#fur)"/>
+  <path d="M158 196 Q156 150 172 140 Q188 150 198 190 Z" fill="#1F2937"/>
+  <path d="M354 196 Q356 150 340 140 Q324 150 314 190 Z" fill="#1F2937"/>
+
+  <!-- Cabeza -->
+  <path d="M120 230 Q256 110 392 230 Q400 330 256 370 Q112 330 120 230 Z" fill="url(#fur)"/>
+
+  <!-- Mejillas blancas -->
+  <path d="M136 290 Q200 262 256 352 Q312 262 376 290 Q352 360 256 384 Q160 360 136 290 Z" fill="#FFFFFF"/>
+
+  <!-- Ojos grandes con brillo -->
+  <ellipse cx="196" cy="240" rx="32" ry="36" fill="#FFFFFF"/>
+  <ellipse cx="316" cy="240" rx="32" ry="36" fill="#FFFFFF"/>
+  <circle cx="200" cy="246" r="22" fill="url(#eye)"/>
+  <circle cx="312" cy="246" r="22" fill="url(#eye)"/>
+  <circle cx="200" cy="246" r="10" fill="#0F172A"/>
+  <circle cx="312" cy="246" r="10" fill="#0F172A"/>
+  <circle cx="207" cy="237" r="6" fill="#FFFFFF"/>
+  <circle cx="319" cy="237" r="6" fill="#FFFFFF"/>
+
+  <!-- Gafas redondas azules -->
+  <circle cx="196" cy="240" r="46" fill="none" stroke="#EF4444" stroke-width="8"/>
+  <circle cx="316" cy="240" r="46" fill="none" stroke="#EF4444" stroke-width="8"/>
+  <path d="M242 236 Q256 226 270 236" fill="none" stroke="#EF4444" stroke-width="8" stroke-linecap="round"/>
+  <path d="M150 232 L120 222" fill="none" stroke="#EF4444" stroke-width="6" stroke-linecap="round"/>
+  <path d="M362 232 L392 222" fill="none" stroke="#EF4444" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Nariz y sonrisa -->
+  <ellipse cx="256" cy="300" rx="13" ry="10" fill="#0F172A"/>
+  <path d="M234 318 Q256 336 278 318" fill="none" stroke="#7C2D12" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Bufanda azul con sello ą -->
+  <path d="M168 380 Q256 400 344 380 L350 404 Q256 424 162 404 Z" fill="#EF4444"/>
+  <circle cx="330" cy="430" r="34" fill="#F59E0B" stroke="#FFFFFF" stroke-width="6"/>
+  <text x="330" y="444" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#FFFFFF">ą</text>
+</svg>
+
